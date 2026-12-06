@@ -14,7 +14,7 @@ jobs:
           channel: stable
       - run: flutter create --org com.example --project-name quetta_ride --platforms=android .
       - run: cp app/main.dart lib/main.dart
-      - run: flutter pub add firebase_core firebase auth cloud_firestore flutter_map latlong2
+            - run: flutter pub add firebase_core firebase_auth cloud_firestore flutter_map latlong2
       - run: sed -i 's/minSdk = flutter.minSdkVersion/minSdk = 23/; s/minSdkVersion flutter.minSdkVersion/minSdkVersion 23/' android/app/build.gradle*
       - run: flutter build apk --debug
       - uses: actions/upload-artifact@v4
